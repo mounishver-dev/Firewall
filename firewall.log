@@ -1,0 +1,62 @@
+[2025-11-19 23:18:21] [PROXY] Proxy Server is running on port 8080
+[2025-11-19 23:18:21] [PROXY] Forwarding traffic to 127.0.0.1:9000
+[2025-11-19 23:19:42] [ALLOW] 127.0.0.1:51354
+[2025-11-19 23:19:42] [PROXY] 127.0.0.1:51354 → ALLOW (Score: 0)
+[2025-11-19 23:19:42] [PROXY ERROR] Real Server at 127.0.0.1:9000 is unreachable.
+[2025-11-19 23:20:05] [ALLOW] 127.0.0.1:51710
+[2025-11-19 23:20:05] [PROXY] 127.0.0.1:51710 → ALLOW (Score: 0)
+[2025-11-19 23:20:05] [PROXY ERROR] Real Server at 127.0.0.1:9000 is unreachable.
+[2025-11-19 23:20:08] [ALLOW] 127.0.0.1:51726
+[2025-11-19 23:20:08] [PROXY] 127.0.0.1:51726 → ALLOW (Score: 0)
+[2025-11-19 23:20:08] [PROXY ERROR] Real Server at 127.0.0.1:9000 is unreachable.
+[2025-11-19 23:21:37] [ALLOW] 127.0.0.1:34726
+[2025-11-19 23:21:37] [PROXY] 127.0.0.1:34726 → ALLOW (Score: 0)
+[2025-11-19 23:21:37] [PROXY ERROR] Real Server at 127.0.0.1:9000 is unreachable.
+[2025-11-19 23:23:16] [ALLOW] 127.0.0.1:33192
+[2025-11-19 23:23:16] [PROXY] 127.0.0.1:33192 → ALLOW (Score: 0)
+[2025-11-20 01:52:56] [PROXY] Proxy Server is running on port 8080
+[2025-11-20 01:52:56] [PROXY] Forwarding traffic to 127.0.0.1:9000
+[2025-11-21 03:58:10] [PROXY] Proxy Server is running on port 8080
+[2025-11-21 03:58:10] [PROXY] Forwarding traffic to 127.0.0.1:9000
+[2025-11-21 03:59:14] [ALLOW] 127.0.0.1:43892
+[2025-11-21 03:59:14] [PROXY] 127.0.0.1:43892 → ALLOW (Score: 0)
+[2025-11-21 03:59:14] [PROXY ERROR] Real Server at 127.0.0.1:9000 is unreachable.
+[2025-11-21 03:59:15] [ALLOW] 127.0.0.1:43898
+[2025-11-21 03:59:15] [PROXY] 127.0.0.1:43898 → ALLOW (Score: 0)
+[2025-11-21 03:59:15] [PROXY ERROR] Real Server at 127.0.0.1:9000 is unreachable.
+[2025-11-21 03:59:23] [ALLOW] 127.0.0.1:43900
+[2025-11-21 03:59:23] [PROXY] 127.0.0.1:43900 → ALLOW (Score: 0)
+[2025-11-21 03:59:23] [PROXY ERROR] Real Server at 127.0.0.1:9000 is unreachable.
+[2025-11-21 04:02:32] [ALLOW] 127.0.0.1:38686
+[2025-11-21 04:02:32] [PROXY] 127.0.0.1:38686 → ALLOW (Score: 0)
+[2025-11-21 04:31:06] [PROXY] Proxy Server is running on port 8080
+[2025-11-21 04:31:06] [PROXY] Forwarding traffic to 127.0.0.1:9000
+[2025-11-21 04:35:39] [PROXY] Proxy Server is running on port 8080
+[2025-11-21 04:35:39] [PROXY] Forwarding traffic to 127.0.0.1:9000
+[2025-11-21 04:42:38] [PROXY] Proxy Server is running on port 8080
+[2025-11-21 04:42:38] [PROXY] Forwarding traffic to 127.0.0.1:9000
+[2025-11-22 05:29:34] [PROXY] Proxy Server is running on port 8080
+[2025-11-22 05:29:34] [PROXY] Forwarding traffic to 127.0.0.1:9000
+[2025-11-22 05:49:14] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 05:49:17] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 05:49:21] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 05:49:26] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 05:49:27] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 05:49:27] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 05:49:27] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 05:49:28] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 05:49:28] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 05:49:28] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 05:49:29] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 05:49:29] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 05:49:29] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 05:49:29] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 05:49:42] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 05:50:00] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 05:50:01] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 05:50:02] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 05:50:04] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 06:21:01] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 06:21:04] [CONTROL] Firewall state changed to: ACTIVE
+[2025-11-22 06:21:05] [CONTROL] Firewall state changed to: INACTIVE
+[2025-11-22 06:21:47] [CONTROL] Firewall state changed to: ACTIVE

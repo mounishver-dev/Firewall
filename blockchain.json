@@ -1,0 +1,237 @@
+[
+    {
+        "index": 0,
+        "timestamp": 1763611509.491673,
+        "data": {
+            "message": "GENESIS_BLOCK"
+        },
+        "prev_hash": "0",
+        "hash": "c55cf91f73944d781c275e591f40269ef83ff8a31e92d51e7da3758f3ef0efbc",
+        "nonce": 0
+    },
+    {
+        "index": 1,
+        "timestamp": 1763612382.0901275,
+        "data": {
+            "event": "ALLOW",
+            "ip": "127.0.0.1",
+            "port": 51354
+        },
+        "prev_hash": "c55cf91f73944d781c275e591f40269ef83ff8a31e92d51e7da3758f3ef0efbc",
+        "hash": "f03337b11bd463c20bdf15a734da99a25d93a7f03d3ad59712cd1518d1561681",
+        "nonce": 0
+    },
+    {
+        "index": 2,
+        "timestamp": 1763612382.0905468,
+        "data": {
+            "event": "FIREWALL_DECISION",
+            "ip": "127.0.0.1",
+            "port": 51354,
+            "action": "ALLOW"
+        },
+        "prev_hash": "f03337b11bd463c20bdf15a734da99a25d93a7f03d3ad59712cd1518d1561681",
+        "hash": "6bfb8c46cfe9b9bb76e6561f7271762383763f6d9be3a65fff7625376c5106d4",
+        "nonce": 0
+    },
+    {
+        "index": 3,
+        "timestamp": 1763612405.9028485,
+        "data": {
+            "event": "ALLOW",
+            "ip": "127.0.0.1",
+            "port": 51710
+        },
+        "prev_hash": "6bfb8c46cfe9b9bb76e6561f7271762383763f6d9be3a65fff7625376c5106d4",
+        "hash": "3e7173332b4daeeedfa27884c03be33d86eafb050edd5a0bf258fb9c7500e084",
+        "nonce": 0
+    },
+    {
+        "index": 4,
+        "timestamp": 1763612405.9043858,
+        "data": {
+            "event": "FIREWALL_DECISION",
+            "ip": "127.0.0.1",
+            "port": 51710,
+            "action": "ALLOW"
+        },
+        "prev_hash": "3e7173332b4daeeedfa27884c03be33d86eafb050edd5a0bf258fb9c7500e084",
+        "hash": "773f860e516914fbbc29b1db537ec004820090acaa476070d469fb57f81dbe2d",
+        "nonce": 0
+    },
+    {
+        "index": 5,
+        "timestamp": 1763612408.4696972,
+        "data": {
+            "event": "ALLOW",
+            "ip": "127.0.0.1",
+            "port": 51726
+        },
+        "prev_hash": "773f860e516914fbbc29b1db537ec004820090acaa476070d469fb57f81dbe2d",
+        "hash": "19ef04224110ecd4e031597232be7539bb3221c282a937158e997f24216fc818",
+        "nonce": 0
+    },
+    {
+        "index": 6,
+        "timestamp": 1763612408.470232,
+        "data": {
+            "event": "FIREWALL_DECISION",
+            "ip": "127.0.0.1",
+            "port": 51726,
+            "action": "ALLOW"
+        },
+        "prev_hash": "19ef04224110ecd4e031597232be7539bb3221c282a937158e997f24216fc818",
+        "hash": "a340040b3677a6e2bac703e27d1530e6a1820b4ef0c15dfd56b096eb81d0ec3a",
+        "nonce": 0
+    },
+    {
+        "index": 7,
+        "timestamp": 1763612497.4580088,
+        "data": {
+            "event": "ALLOW",
+            "ip": "127.0.0.1",
+            "port": 34726
+        },
+        "prev_hash": "a340040b3677a6e2bac703e27d1530e6a1820b4ef0c15dfd56b096eb81d0ec3a",
+        "hash": "0f6fcc0655844ff57521388b8ac1f9eb911c64adb5788bca99cf69c574ec28ae",
+        "nonce": 0
+    },
+    {
+        "index": 8,
+        "timestamp": 1763612497.458509,
+        "data": {
+            "event": "FIREWALL_DECISION",
+            "ip": "127.0.0.1",
+            "port": 34726,
+            "action": "ALLOW"
+        },
+        "prev_hash": "0f6fcc0655844ff57521388b8ac1f9eb911c64adb5788bca99cf69c574ec28ae",
+        "hash": "3cc133a4367b13437377d2d6288ac5f306049ea07c178c63dedce03650cddf1e",
+        "nonce": 0
+    },
+    {
+        "index": 9,
+        "timestamp": 1763612596.1029787,
+        "data": {
+            "event": "ALLOW",
+            "ip": "127.0.0.1",
+            "port": 33192
+        },
+        "prev_hash": "3cc133a4367b13437377d2d6288ac5f306049ea07c178c63dedce03650cddf1e",
+        "hash": "c3abcdb184c01906394b021d0d996137ebc0c622335edaabb2411c162b039a80",
+        "nonce": 0
+    },
+    {
+        "index": 10,
+        "timestamp": 1763612596.1035974,
+        "data": {
+            "event": "FIREWALL_DECISION",
+            "ip": "127.0.0.1",
+            "port": 33192,
+            "action": "ALLOW"
+        },
+        "prev_hash": "c3abcdb184c01906394b021d0d996137ebc0c622335edaabb2411c162b039a80",
+        "hash": "b521856d4e3856d9f6daa7ba36a8ba922c0e1d4e70f59ec532f42f444d656387",
+        "nonce": 0
+    },
+    {
+        "index": 11,
+        "timestamp": 1763715554.292517,
+        "data": {
+            "event": "ALLOW",
+            "ip": "127.0.0.1",
+            "port": 43892
+        },
+        "prev_hash": "b521856d4e3856d9f6daa7ba36a8ba922c0e1d4e70f59ec532f42f444d656387",
+        "hash": "e449143cb1532994171a66259d64b1f3b2cd0bd94016833b56528ae2e6f356a6",
+        "nonce": 0
+    },
+    {
+        "index": 12,
+        "timestamp": 1763715554.305824,
+        "data": {
+            "event": "FIREWALL_DECISION",
+            "ip": "127.0.0.1",
+            "port": 43892,
+            "action": "ALLOW"
+        },
+        "prev_hash": "e449143cb1532994171a66259d64b1f3b2cd0bd94016833b56528ae2e6f356a6",
+        "hash": "bf5470a654fb8ed7a81a9970132445109493f9d887f7dd3661f2259b6abd2306",
+        "nonce": 0
+    },
+    {
+        "index": 13,
+        "timestamp": 1763715555.5379977,
+        "data": {
+            "event": "ALLOW",
+            "ip": "127.0.0.1",
+            "port": 43898
+        },
+        "prev_hash": "bf5470a654fb8ed7a81a9970132445109493f9d887f7dd3661f2259b6abd2306",
+        "hash": "44ef97ea90de9e5efedcc47ffdde56521b15bf98fc3bd9991b3461ca4a84d23d",
+        "nonce": 0
+    },
+    {
+        "index": 14,
+        "timestamp": 1763715555.538654,
+        "data": {
+            "event": "FIREWALL_DECISION",
+            "ip": "127.0.0.1",
+            "port": 43898,
+            "action": "ALLOW"
+        },
+        "prev_hash": "44ef97ea90de9e5efedcc47ffdde56521b15bf98fc3bd9991b3461ca4a84d23d",
+        "hash": "6985309ea63bc3e849bb5edafd36170b9a5f0588fc1327dbad98ccb70c824cd1",
+        "nonce": 0
+    },
+    {
+        "index": 15,
+        "timestamp": 1763715563.5036373,
+        "data": {
+            "event": "ALLOW",
+            "ip": "127.0.0.1",
+            "port": 43900
+        },
+        "prev_hash": "6985309ea63bc3e849bb5edafd36170b9a5f0588fc1327dbad98ccb70c824cd1",
+        "hash": "e1c4a02f58f005ef5e256fb17b0ff08a0809f5f911118de6b2b289608406d6da",
+        "nonce": 0
+    },
+    {
+        "index": 16,
+        "timestamp": 1763715563.5055578,
+        "data": {
+            "event": "FIREWALL_DECISION",
+            "ip": "127.0.0.1",
+            "port": 43900,
+            "action": "ALLOW"
+        },
+        "prev_hash": "e1c4a02f58f005ef5e256fb17b0ff08a0809f5f911118de6b2b289608406d6da",
+        "hash": "f94feef19c10f0cac12cb608d4bb6a239c2fad92465c0d49e2aff5a51733cfdc",
+        "nonce": 0
+    },
+    {
+        "index": 17,
+        "timestamp": 1763715752.473495,
+        "data": {
+            "event": "ALLOW",
+            "ip": "127.0.0.1",
+            "port": 38686
+        },
+        "prev_hash": "f94feef19c10f0cac12cb608d4bb6a239c2fad92465c0d49e2aff5a51733cfdc",
+        "hash": "3a49de98451302509f54e13147462434435ce30a32e600e63efc05b00fd455f1",
+        "nonce": 0
+    },
+    {
+        "index": 18,
+        "timestamp": 1763715752.4749112,
+        "data": {
+            "event": "FIREWALL_DECISION",
+            "ip": "127.0.0.1",
+            "port": 38686,
+            "action": "ALLOW"
+        },
+        "prev_hash": "3a49de98451302509f54e13147462434435ce30a32e600e63efc05b00fd455f1",
+        "hash": "864ef41b1532f6e62e44b0d1cad5337b7807d2c7a29deb8923d230b20ff1f43a",
+        "nonce": 0
+    }
+]

@@ -1,0 +1,11 @@
+[
+    {
+        "index": 0,
+        "timestamp": 1763545997.0919025,
+        "data": {
+            "message": "GENESIS"
+        },
+        "prev_hash": "0",
+        "hash": "786aa219fe82577dc82fe8cb608a7dab443f20682ee63042ea437be995d2d5d2"
+    }
+]
